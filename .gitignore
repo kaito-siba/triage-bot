@@ -10,6 +10,8 @@ devenv.local.nix
 
 # codex
 .codex/*
+.serena/
+.spec-workflow/
 
 # general
 !.gitkeep
