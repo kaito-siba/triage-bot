@@ -1,0 +1,12 @@
+{
+	"id": "approval_1758178097901_b5ahwb1mx",
+	"title": "Requirements document for slack-triage-bot",
+	"filePath": ".spec-workflow/specs/slack-triage-bot/requirements.md",
+	"type": "document",
+	"status": "approved",
+	"createdAt": "2025-09-18T06:48:17.901Z",
+	"category": "spec",
+	"categoryName": "slack-triage-bot",
+	"response": "ダッシュボードから承認",
+	"respondedAt": "2025-09-18T08:18:58.545Z"
+}
