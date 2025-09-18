@@ -1,0 +1,7 @@
+node_modules/**
+.devenv/**
+.direnv/**
+.serena/**
+.spec-workflow/approvals/**
+
+# Allow docs or other directories if needed
